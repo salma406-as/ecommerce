@@ -1,0 +1,104 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.2"/>
+  <title>ShopZone | Home</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Custom Animations -->
+  <style>
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(25px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade {
+      animation: fadeIn 0.6s ease-in-out;
+    }
+  </style>
+</head>
+<body class="bg-gray-200">
+<nav class="bg-blue-600 text-white px-6 py-4 flex justify-between items-center">
+  <h1 class="text-2xl font-bold">ShopZone</h1>
+  <ul class="flex gap-6 font-medium">
+    <li><a href="index.html" class="hover:underline">Home</a></li>
+    <li><a href="fashion.html">Fashion</a></li>
+    <li><a href="mobiles.html">Mobiles</a></li>
+    <li><a href="electronics.html">Electronics</a></li>
+    <li><a href="tv.html">TV & Appliances</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="flex gap-4 items-center">
+    <span id="username" class="font-semibold"></span>
+    🛒 <span id="cartCount" class="bg-white text-blue-600 px-2 rounded">0</span>
+  </div>
+</nav>
+<section class="bg-gradient-to-r from-blue-500 to-indigo-600 text-white py-16 text-center animate-fade">
+  <h2 class="text-4xl font-bold mb-4">Big Billion Days 🎉</h2>
+  <p class="text-lg">Best prices on Fashion, Electronics & More</p>
+</section>
+<section class="p-8">
+  <h2 class="text-2xl font-bold mb-6">Featured Products</h2>
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+    <!-- PRODUCT CARD -->
+    <div class="bg-white rounded-lg shadow hover:shadow-xl transition animate-fade">
+      <div class="overflow-hidden cursor-pointer">
+        <img src="https://via.placeholder.com/300"
+             class="hover:scale-110 transition duration-300"
+             onclick="expandImage(this)">
+      </div>
+      <div class="p-4">
+        <h3 class="font-semibold">Running Shoes</h3>
+        <p class="text-green-600 font-bold">₹2,999</p>
+        <span class="inline-block bg-red-500 text-white text-xs px-2 rounded">25% OFF</span>
+        <button onclick="addToCart('Running Shoes',2999)"
+          class="mt-3 w-full bg-blue-600 text-white py-2 rounded hover:animate-bounce">
+          Add to Cart 
+        </button>
+      </div>
+    </div>
+    <div class="bg-white rounded-lg shadow hover:shadow-xl transition animate-fade">
+      <div class="overflow-hidden cursor-pointer">
+        <img src="https://via.placeholder.com/300"
+             class="hover:scale-110 transition duration-300"
+             onclick="expandImage(this)">
+      </div>
+      <div class="p-4">
+        <h3 class="font-semibold">Smartphone</h3>
+        <p class="text-green-600 font-bold">₹14,999</p>
+        <span class="inline-block bg-red-500 text-white text-xs px-2 rounded">15% OFF</span>
+        <button onclick="addToCart('Smartphone',14999)"
+          class="mt-3 w-full bg-blue-600 text-white py-2 rounded hover:animate-bounce">
+          Add to Cart
+        </button>
+      </div>
+    </div>
+    <div class="bg-white rounded-lg shadow hover:shadow-xl transition animate-fade">
+      <div class="overflow-hidden cursor-pointer">
+        <img src="https://via.placeholder.com/300"
+             class="hover:scale-110 transition duration-300"
+             onclick="expandImage(this)">
+      </div>
+      <div class="p-4">
+        <h3 class="font-semibold">Laptop</h3>
+        <p class="text-green-600 font-bold">₹59,999</p>
+        <span class="inline-block bg-red-500 text-white text-xs px-2 rounded">10% OFF</span>
+        <button onclick="addToCart('Laptop',59999)"
+          class="mt-3 w-full bg-blue-600 text-white py-2 rounded hover:animate-bounce">
+          Add to Cart
+        </button>
+      </div>
+    </div>
+    <div class="bg-white rounded-lg shadow hover:shadow-xl transition animate-fade">
+      <div class="overflow-hidden cursor-pointer">
+        <img src="https://via.placeholder.com/300"
+             class="hover:scale-110 transition duration-300"
+             onclick="expandImage(this)">
+      </div>
+      <div class="p-4">
+        <h3 class="font-semibold">Smart TV</h3>
+        <p class="text-green-600 font-bold">₹32,999</p>
+        <span class="inline-block bg-red-500 text-white text-xs px-2 rounded">25% OFF</span>
+        <button onclick="addToCart('Smart TV',32999)"
+        <button onclick="wishlist('Smart TV',32999)"
+          class="mt-3 w-full bg-blue-600 text-white py-2 rounded h

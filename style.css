@@ -1,0 +1,91 @@
+body{
+  margin:0;
+  font-family:Arial;
+  background:white;
+}
+
+.navbar{
+  background:#2875f069;
+  color:white;
+  padding:12px 20px;
+  display:flex;
+  justify-content:space-between;
+}
+.navbar a{
+  color:white;
+  margin:0 8px;
+  text-decoration:none;
+}
+
+.banner{
+  background:rgba(255, 255, 255, 0.801);
+  padding:30px;
+  text-align:center;
+}
+
+.section{
+  padding:20px;
+}
+.center{
+  text-align:center;
+}
+
+.products{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:white;
+  width:200px;
+  padding:15px;
+  border-radius:8px;
+  text-align:center;
+  position:relative;
+  transition:0.3s;
+}
+.card:hover{
+  transform:scale(1.05);
+  box-shadow:0 4px 10px gray;
+}
+ 
+
+
+.badge{
+  background:red;
+  color:white;
+  font-size:12px;
+  padding:2px 6px;
+  position:absolute;
+  top:8px;
+  left:8px;
+}
+
+.box{
+  background:white;
+  width:300px;
+  padding:20px;
+}
+
+input, textarea{
+  width:100%;
+  padding:8px;
+  margin:8px 0;
+}
+
+button, .btn{
+  display:block;
+  width:100%;
+  background:#2874f0;
+  color:rgb(255, 255, 255);
+  border:none;
+  padding:8px;
+  cursor:pointer;
+  text-align:center;
+  text-decoration:none;
+}
+button:hover, .btn:hover{
+  background:#d70bbc;
+}
+
